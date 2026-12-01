@@ -34,6 +34,7 @@ window.NAV = [
       { title: "Concurrency and executors", path: "core-java/multithreading/java-multithreading-concurrency", desc: "Threads, locks, volatile, CompletableFuture." },
       { title: "JVM memory and garbage collection", desc: "Heap layout, GC algorithms, tuning basics." },
       { title: "Java 8, Streams and lambdas", path: "core-java/java8-stream-api", desc: "Pipelines, collectors, common pitfalls." },
+      { title: "JVM, Memory and Garbage collectors", path: "core-java/jvm-memory-management-and-gc", desc: "jvm-memory-management-and-gc" },
       { title: "Java 17 and 21 features", desc: "Records, sealed classes, virtual threads." }
     ]},
   { id: "spring", emoji: "🍃", title: "Spring Boot",
@@ -48,7 +49,8 @@ window.NAV = [
       { title: "Springboot Testing", path: "springboot/spring-boot-testing", desc: "Springboot testing" },
       { title: "Auto-configuration", path: "springboot/spring-boot-core", desc: "How starters and conditions wire beans." },
       { title: "Transactions", path: "springboot/spring-boot-core", desc: "@Transactional, propagation, common traps." },
-      { title: "REST API design", path: "springboot/spring-boot-core", desc: "Idempotency, versioning, error handling." }
+      { title: "REST API design", path: "springboot/spring-boot-core", desc: "Idempotency, versioning, error handling." },
+      { title: "Spring Data JPA", path: "springboot/spring-data-jpa", desc: "Spring Data JPA" }
     ]},
   { id: "kafka", emoji: "📨", title: "Kafka and messaging",
     desc: "Event-driven design for production and interviews.",
